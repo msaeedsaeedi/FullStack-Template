@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "encore run",
-    "test": "vitest run"
+    "test": "vitest run",
+    "clean": "rimraf .encore .turbo encore.gen node_modules"
   },
   "devDependencies": {
     "@types/node": "^20.5.7",
